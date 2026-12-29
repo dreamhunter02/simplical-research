@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Innovations in Transformer Architectures",
+    "description": "Looped transformers, latent recurrence, discrete diffusion language models, and reasoning dynamics that move beyond standard left-to-right decoding."
+  },
+  {
+    "title": "Private Self-Knowledge & Model Interpretability",
+    "description": "Studying what neural networks internally represent, probing weights and adapters as data, and surfacing hidden model behaviors."
+  },
+  {
+    "title": "Agent Safety",
+    "description": "Defending tool-using and retrieval agents against indirect prompt injection, multi-hop poisoning, and multi-turn reliability collapse."
+  },
+  {
+    "title": "Multimodal Applications",
+    "description": "Cross-modal intelligence spanning speech synthesis and mixed-lingual audio, vision-language systems, and embodied robot learning."
+  },
+  {
+    "title": "AI for Humanity",
+    "description": "Open-source tools, scientific applications, and accessible research methods built to broaden who benefits from and contributes to AI."
+  },
+  {
+    "title": "Memory, Context & KV-Cache Dynamics",
+    "description": "Measuring the true information capacity of attention caches, curing long-horizon context rot, and building structured agent memory beyond flat retrieval."
+  },
+  {
+    "title": "Post-Training, Test-Time Scaling & Game-Theoretic RL",
+    "description": "Reinforcement learning with verifiable rewards, mechanism-design incentives against reasoning shortcuts, and budget-aware inference scaling."
+  },
+  {
+    "title": "Evaluation Science & Reproducible Tooling",
+    "description": "Principled, axiom-grounded evaluation frameworks and lightweight open benchmarks that measure real capability without hyperscaler budgets."
+  }
+]

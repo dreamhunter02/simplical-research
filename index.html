@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simplicial Research Collective</title>
+  <meta name="description" content="Simplicial Research Collective — Expanding artificial intelligence, one simplex at a time. An open AI research collective studying how AI works, building free tools, and publishing in plain language." />
+  <meta name="color-scheme" content="light" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Simplicial Research Collective" />
+  <meta property="og:description" content="Expanding artificial intelligence, one simplex at a time." />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+  <!-- FOUC Prevention: Default strictly to Evergreen Light unless user saved dark override -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('simplicial-theme');
+        if (saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+          document.querySelector('meta[name="color-scheme"]').content = 'dark';
+        }
+      } catch (_) {}
+    })();
+  </script>
+
+  <!-- Editorial Serif (Source Serif 4 / Charter) + Clean UI Sans + JetBrains Mono for code/tags -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400&display=swap" rel="stylesheet" />
+
+  <!-- KaTeX via CDN (deferred so zero render blocking; renders math in future notes/abstracts) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a href="#main-heading" class="skip-link visually-hidden">Skip to main content</a>
+
+  <!-- 1. HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#about" class="brand" aria-label="Simplicial Research Collective home">
+        <svg class="brand-mark" role="img" width="24" height="24" viewBox="0 0 28 28" fill="none">
+          <title>Simplicial Research Collective</title>
+          <polygon points="14,3 25,22 3,22" class="mark-fill" />
+          <line x1="14" y1="3" x2="14" y2="15.5" class="mark-edge" />
+          <line x1="3" y1="22" x2="14" y2="15.5" class="mark-edge" />
+          <line x1="25" y1="22" x2="14" y2="15.5" class="mark-edge" />
+          <circle cx="14" cy="3" r="1.8" class="mark-vertex" />
+          <circle cx="25" cy="22" r="1.8" class="mark-vertex" />
+          <circle cx="3" cy="22" r="1.8" class="mark-vertex" />
+          <circle cx="14" cy="15.5" r="2.4" class="mark-apex" />
+        </svg>
+        <span class="brand-name">Simplicial <span class="brand-suffix">Research Collective</span></span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <!-- TODO: Add href attributes when GitHub & Hugging Face orgs are live -->
+        <a class="dead-link desktop-only" aria-disabled="true">GitHub</a>
+        <a class="dead-link desktop-only" aria-disabled="true">Hugging Face</a>
+
+        <a href="#join" class="nav-cta">Join us</a>
+
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+          <svg id="icon-moon" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg id="icon-sun" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" hidden>
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41" />
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-flow">
+    <!-- 2. HERO -->
+    <section id="about" class="hero">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <h1 id="main-heading" tabindex="-1">Simplicial Research Collective</h1>
+
+          <p class="hero-tagline">
+            Expanding artificial intelligence, one <em class="accent-em">simplex</em> at a time.
+          </p>
+
+          <p class="hero-intro">
+            We study how artificial intelligence works, build free tools for doing so, and publish what we find in plain language. Anyone can take part, independent of background.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#join" class="btn-primary">
+              Join us <span aria-hidden="true">↓</span>
+            </a>
+            <a href="#themes" class="btn-soft">
+              Active themes
+            </a>
+          </div>
+        </div>
+
+        <!-- Sage-tinted Geometric Simplex & Dictionary Card -->
+        <div class="hero-card">
+          <svg class="simplex-art" role="img" viewBox="0 0 280 155">
+            <title>Geometric simplicial complex with vertices, edges, shaded triangles, and a tetrahedron</title>
+            <polygon class="art-face art-face--pine" points="44,126 106,24 146,136" />
+            <polygon class="art-face art-face--ochre" points="106,24 210,28 146,136" />
+            <polygon class="art-face art-face--pine-light" points="210,28 240,118 146,136" />
+
+            <g class="art-edges">
+              <line x1="44" y1="126" x2="106" y2="24" />
+              <line x1="44" y1="126" x2="146" y2="136" />
+              <line x1="106" y1="24" x2="146" y2="136" />
+              <line x1="106" y1="24" x2="210" y2="28" />
+              <line x1="210" y1="28" x2="146" y2="136" />
+              <line x1="146" y1="136" x2="240" y2="118" />
+              <line x1="210" y1="28" x2="240" y2="118" />
+              <line x1="106" y1="24" x2="240" y2="118" class="art-edge-back" />
+            </g>
+
+            <g class="art-vertices">
+              <circle class="art-node" cx="44" cy="126" r="4" />
+              <circle class="art-node art-node--pine" cx="106" cy="24" r="5.5" />
+              <circle class="art-node" cx="210" cy="28" r="4.5" />
+              <circle class="art-node art-node--ochre" cx="146" cy="136" r="5" />
+              <circle class="art-node" cx="240" cy="118" r="4" />
+            </g>
+          </svg>
+
+          <aside class="dict-card" aria-label="Definition of simplicial">
+            <div class="dict-head">
+              <span class="dict-word">sim·pli·cial</span>
+              <span class="dict-ipa">/sɪmˈplɪʃ.əl/</span>
+              <span class="dict-pos">adj.</span>
+            </div>
+            <p class="dict-def">
+              From Latin <em>simplex</em> (“simple, single”): built from the simplest geometric primitives, and in research, uncovering the simple ideas from which complex intelligence is built.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ACTIVE THEMES (2-Column Collapsible Accordion Boxes loaded from data/themes.json) -->
+    <section id="themes" class="themes-section">
+      <div class="section-bar">
+        <h2>Active Themes</h2>
+        <button id="themes-toggle-all" type="button" class="text-action" aria-expanded="false">
+          Expand all
+        </button>
+      </div>
+      <div id="themes-grid" class="themes-grid"></div>
+    </section>
+
+    <!-- 4 & 5. RESEARCH + PEOPLE (Balanced Side-by-Side Cards at Launch; Auto-Expands as Research Grows) -->
+    <section id="research-people" class="duo-section">
+      <div id="research" class="surface-card research-card">
+        <div class="research-header">
+          <h2>Research</h2>
+          <div id="project-filters" class="filter-bar" role="group" aria-label="Filter research by category" hidden></div>
+        </div>
+        <ul id="projects-list" class="plain-list">
+          <li class="coming-soon">Coming soon.</li>
+        </ul>
+      </div>
+
+      <div id="people" class="surface-card people-card">
+        <h2>People</h2>
+        <ul id="people-list" class="plain-list">
+          <li class="person-row">
+            <div class="person-id">
+              <span class="person-name">Vineeth Kalluru</span>
+              <span class="person-role">Founder</span>
+            </div>
+            <div class="person-links">
+              <a href="https://vineethkalluru.com" target="_blank" rel="noopener noreferrer" class="accent-link">Website ↗</a>
+              <a href="https://github.com/dreamhunter02" target="_blank" rel="noopener noreferrer" class="accent-link">GitHub ↗</a>
+              <a href="https://scholar.google.com/citations?user=3Gq4h-0AAAAJ" target="_blank" rel="noopener noreferrer" class="accent-link">Scholar ↗</a>
+              <a href="https://x.com/vineethkalluru" target="_blank" rel="noopener noreferrer" class="accent-link">X ↗</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 6. JOIN US (Deep Forest-Green Contrast Banner — Uncluttered & Scannable) -->
+    <section id="join" class="join-banner">
+      <div class="join-pitch">
+        <h2>Join the collective</h2>
+        <p>
+          Whether you want to build frontier research or mentor independent teams, start with a short statement of purpose. We read every submission and coordinate active work on Discord.
+        </p>
+        <div class="join-actions">
+          <!-- TODO: Replace href with your live Google Form URL -->
+          <a href="https://forms.gle/YOUR_GOOGLE_FORM_ID" target="_blank" rel="noopener noreferrer" class="btn-banner">
+            Join us <span aria-hidden="true">↗</span>
+          </a>
+          <div class="banner-deadlinks">
+            <!-- TODO: Add href attributes when Discord, GitHub, and Hugging Face are live -->
+            <a aria-disabled="true">Discord</a>
+            <a aria-disabled="true">GitHub</a>
+            <a aria-disabled="true">Hugging Face</a>
+          </div>
+        </div>
+      </div>
+
+      <ul class="benefits-list">
+        <li>
+          <span class="benefit-mark" aria-hidden="true">◆</span>
+          <span><strong>Sponsored GPUs</strong> — compute support for promising experiments</span>
+        </li>
+        <li>
+          <span class="benefit-mark" aria-hidden="true">◆</span>
+          <span><strong>Access to mentors</strong> — direct guidance from seasoned researchers</span>
+        </li>
+        <li>
+          <span class="benefit-mark" aria-hidden="true">◆</span>
+          <span><strong>Top-tier conference guidance</strong> — help shaping publishable papers</span>
+        </li>
+        <li>
+          <span class="benefit-mark" aria-hidden="true">◆</span>
+          <span><strong>Frontier research</strong> — active participation, not watching from afar</span>
+        </li>
+        <li>
+          <span class="benefit-mark" aria-hidden="true">◆</span>
+          <span><strong>Global peers</strong> — like-minded builders across the world</span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- 7. FOOTER -->
+  <footer class="container site-footer">
+    <span>© <span id="year">2026</span> Simplicial Research Collective</span>
+    <span>Prose CC BY 4.0 · Code MIT</span>
+  </footer>
+</body>
+</html>
