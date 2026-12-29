@@ -11,12 +11,11 @@ A zero-build, fast-loading static website for **Simplicial Research Collective**
 - **Data-driven via Pull Requests:** Update active themes (`data/themes.json`), publish research (`data/projects.json`), or add contributors and mentors (`data/people.json`) without touching HTML or JS.
 - **Math ready:** KaTeX loads deferred via CDN so LaTeX equations (`$...$` and `$$...$$`) render cleanly in themes and research abstracts.
 
-## Before You Launch (Wire Live Links)
+## Remaining Placeholder Links
 
 Search `index.html` for `TODO` when ready to activate placeholder links:
 
-1. `https://forms.gle/YOUR_GOOGLE_FORM_ID` — replace with your unified **Join us** Google Form URL.
-2. `Discord`, `GitHub`, and `Hugging Face` — currently intentional deadlinks (`aria-disabled="true"` without `href`); add `href="..."` once those accounts are live.
+1. `Discord`, `GitHub`, and `Hugging Face` — currently intentional deadlinks (`aria-disabled="true"` without `href`); add `href="..."` once those accounts are live.
 
 ## Deploying to GitHub Pages
 
