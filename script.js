@@ -37,8 +37,8 @@
         description: 'Measuring the true information capacity of attention caches, curing long-horizon context rot, and building structured agent memory beyond flat retrieval.'
       },
       {
-        title: 'Post-Training, Test-Time Scaling & Game-Theoretic RL',
-        description: 'Reinforcement learning with verifiable rewards, mechanism-design incentives against reasoning shortcuts, and budget-aware inference scaling.'
+        title: 'Post-Training & Test-Time Scaling',
+        description: 'Reinforcement learning with verifiable rewards, efficient post-training recipes, and budget-aware inference-time compute scaling.'
       },
       {
         title: 'Evaluation Science & Reproducible Tooling',
